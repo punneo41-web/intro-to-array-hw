@@ -1,0 +1,22 @@
+<html>
+
+<head>
+    <title>join and pop</title>
+</head>
+
+<body>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <p id="demo2"></p>
+    <script>
+        var planets = ["mars", "earth", "jvenus", "mercury"];
+        document.getElementById("demo").innerHTML = planets.join("~");
+
+        document.getElementById("demo1").innerHTML = planets;
+
+        planets.pop();
+        document.getElementById("demo2").innerHTML = planets;
+    </script>
+</body>
+
+</html>
